@@ -1,0 +1,6 @@
+{
+  "name": "Arena Mabar — Game Multiplayer Localhost & LAN",
+  "description": "Game arena multiplayer real-time 2 hingga 8 pemain yang dapat dimainkan bersama melalui localhost maupun jaringan Wi-Fi yang sama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
